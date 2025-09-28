@@ -1,1 +1,1 @@
-# thruster-allocation-simulator
+# Thruster Allocation Simulator
